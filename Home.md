@@ -7,7 +7,7 @@ The most basic installation is:
 
 **Note: once logged into RSI Launcher, change game install to something that looks like:**
 
-    `Z:\path\to\prefix\drive_c\Program Files\Roberts Space Industries`
+    `Z:\path\to\prefix\star-citizen\drive_c\Program Files\Roberts Space Industries`
 
 **This is needed for proper downloads.**
 
