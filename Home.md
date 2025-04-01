@@ -1,7 +1,7 @@
 The most basic installation is:
 
 * Download latest release
-* Extract both files then run hal-sc-manager.sh. 
+* Extract both files then run hal-sc-manager.sh (you DO NOT have to run as sudo, but if you want to you can for system-wide play script install)
 * It will launch the RSI Launcher Installer, click through then close the installer **without** running RSI Launcher. 
 * Finally run hal-sc-play from a terminal or through a shortcut. 
 
