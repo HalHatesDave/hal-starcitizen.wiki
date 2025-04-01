@@ -1,6 +1,6 @@
 # Default Installation:
 
-* To Install run `halscript-sc-installer.sh`. Once done it will auto-run sc-install.
+* To Install run `halscripts-starcitizen.sh`. Once done it will auto-run sc-install.
 
 * Once RSI Launcher is installed __**DO NOT LAUNCH RSI**__ from the completion screen. Untick "Run RSI Launcher" and hit finish.
 
