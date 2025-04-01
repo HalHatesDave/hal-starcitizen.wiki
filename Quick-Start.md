@@ -1,15 +1,20 @@
-# Default Installation:
+The most basic installation is:
 
-* To Install run `halscripts-starcitizen.sh`. Once done it will auto-run sc-install.
+* Download latest release
+* Extract both files then run hal-sc-manager.sh. 
+* It will launch the RSI Launcher Installer, click through then close the installer **without** running RSI Launcher. 
+* Finally run hal-sc-play from a terminal or through a shortcut. 
 
-* Once RSI Launcher is installed __**DO NOT LAUNCH RSI**__ from the completion screen. Untick "Run RSI Launcher" and hit finish.
+**Note: once logged into RSI Launcher, change game install to something that looks like:**
 
-* You will then be prompted to start sc-proton, hit enter for default Y to run, or N and enter to close. 
+    `Z:\path\to\prefix\drive_c\Program Files\Roberts Space Industries`
 
-* Once in the launcher, login and make sure to set the game installation path. It will look something like:
+**This is needed for proper downloads.**
 
-        `Z:\path\to\prefix\star-citizen\drive_c\Program Files\Robert Space Industries\`
+***
 
-* You are now ready to play the game!
+Additionally you can run `hal-sc-play --wineprefix [CUSTOM_PREFIX_DIRECTORY]` if you already have RSI installed but want to use the hal-sc-play script. Not recommended though.
 
-* Shortcuts will be auto-generated to run sc-proton, and can be started from the terminal as well by running `sc-proton`.
+***
+
+To update: run `hal-sc-manager --update` and it will grab the latest play script from GitHub.
