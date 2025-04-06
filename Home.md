@@ -1,7 +1,9 @@
 The most basic installation is:
 
 * Download latest release
-* Extract both files then run hal-sc-manager.sh (you DO NOT have to run as sudo, but if you want to you can for system-wide play script install)
+* Extract both files and edit hal-sc-play.sh to your liking (default is fine for most)
+* ******Edit line 73 with your VRAM size in bytes******!
+* then run hal-sc-manager.sh (Note: you DO NOT have to run these as sudo, but if you want to you can for system-wide play script install)
 * It will launch the RSI Launcher Installer, click through then close the installer **without** running RSI Launcher. 
 * Finally run hal-sc-play from a terminal or through a shortcut. 
 
@@ -17,4 +19,4 @@ Additionally you can run `hal-sc-play --wineprefix [CUSTOM_PREFIX_DIRECTORY]` if
 
 ***
 
-To update: run `hal-sc-manager --update` and it will grab the latest play script from GitHub.
+To update: run `hal-sc-manager --update` and it will grab the latest hal-sc-play script from GitHub.
